@@ -1,0 +1,7 @@
+{
+  "system_name": "Customer Support AI",
+  "description": "A customer-support chatbot uses customer names, email addresses and conversation history. It generates responses using an external LLM API. We have not completed bias testing or red-team testing. The bot may answer questions about account information and is used by customers from different regions.",
+  "deployment": "General",
+  "data_sensitivity": "High",
+  "human_oversight": true
+}
